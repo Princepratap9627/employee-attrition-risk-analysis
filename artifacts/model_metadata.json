@@ -1,0 +1,9 @@
+{
+  "best_model_name": "random_forest",
+  "thresholds": {
+    "logistic_regression": 0.61,
+    "random_forest": 0.22,
+    "gradient_boosting": 0.2
+  },
+  "selection_metric": "recall_priority"
+}

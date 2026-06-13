@@ -1,0 +1,21 @@
+{
+  "global_median_monthly_income": 4919.0,
+  "role_medians": {
+    "Healthcare Representative": 6811.0,
+    "Human Resources": 3093.0,
+    "Laboratory Technician": 2886.0,
+    "Manager": 17454.5,
+    "Manufacturing Director": 6447.0,
+    "Research Director": 16510.0,
+    "Research Scientist": 2887.5,
+    "Sales Executive": 6231.0,
+    "Sales Representative": 2579.0
+  },
+  "level_medians": {
+    "1": 2670.0,
+    "2": 5340.0,
+    "3": 9980.0,
+    "4": 16154.0,
+    "5": 19232.0
+  }
+}
