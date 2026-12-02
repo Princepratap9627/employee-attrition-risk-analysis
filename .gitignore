@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+tempCodeRunnerFile.py
+artifacts/matplotlib-cache/
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
