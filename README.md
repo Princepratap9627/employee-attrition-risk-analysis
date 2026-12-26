@@ -1,8 +1,10 @@
 # IBM HR Employee Attrition Risk Analysis
 
+🌐 **Live Demo:** [employee-attrition-risk-analysis-edqv.onrender.com](https://employee-attrition-risk-analysis-edqv.onrender.com/)
+
 A machine learning web application built with **Python, Scikit-learn, Pandas, and Flask** to predict employee attrition risk on the IBM HR Analytics dataset (`1,470` records) and visualize model performance and EDA insights.
 
-🌐 **Live Demo:** [employee-attrition-risk-analysis-edqv.onrender.com](https://employee-attrition-risk-analysis-edqv.onrender.com/)
+![Attrition vs Job Role EDA](docs/attrition-eda.png)
 
 ---
 
